@@ -422,9 +422,7 @@ Unlike a manual Quick Menu, it updates itself: changes to `homeassistant_config.
 <img src="assets/error_message.png" style="width:70%; height:auto;" />
 </p>
 
-### Resources
-[KOReader Website](https://koreader.rocks/)
+<br>
 
-[Home Assistant: REST API](https://developers.home-assistant.io/docs/api/rest/)  
-[Home Assistant: Performing actions](https://www.home-assistant.io/docs/scripts/perform-actions/)  
-[Home Assistant: State and state object](https://www.home-assistant.io/docs/configuration/state_object/)
+> [!TIP]
+> Try the experimental **[homeassistant2.koplugin](https://github.com/moritz-john/homeassistant2.koplugin)**: clearer config error messages and no restart needed for config changes. It can only trigger actions, so stay on V1 if you need states or templates. Configs aren't compatible, but both can be installed together.
